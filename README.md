@@ -2,7 +2,7 @@
 
 A harmless Wi-Fi prank that rickrolls your friends when they connect to your fake network! 🤡
 
-![Prank Preview](https://via.placeholder.com/800x400/ee5a24/ffffff?text=YOU'VE+BEEN+PRANKED!)
+![Prank Preview](https://drive.google.com/file/d/1ft5d8OFr5vrUyDvWrtfn6xeJq-_eRAhY/view?usp=sharing)
 
 ---
 
